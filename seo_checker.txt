@@ -1,0 +1,32 @@
+
+============================================================
+  SEO CHECKER - Search Engine Optimization Audit
+============================================================
+Project: C:\Users\pcbob\Documents\sites\FamaciaSaoJose
+Time: 2026-03-28 21:28:49
+------------------------------------------------------------
+Found 10 page files to analyze
+
+============================================================
+SEO ANALYSIS RESULTS
+============================================================
+
+Issue Summary:
+  [10] Missing Open Graph tags
+
+Affected files (10):
+  - alimentos.html
+  - carrinho.html
+  - cosmeticos.html
+  - higiene.html
+  - index.html
+  ... and 5 more
+
+{
+  "script": "seo_checker",
+  "project": "C:\\Users\\pcbob\\Documents\\sites\\FamaciaSaoJose",
+  "files_checked": 10,
+  "files_with_issues": 10,
+  "issues_found": 10,
+  "passed": false
+}

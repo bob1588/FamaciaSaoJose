@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Farmácia São José — Loja online de medicamentos, cosméticos, higiene, produtos ortopédicos e alimentícios em Caucaia-CE. Compre online e receba em casa!">
+  <meta name="keywords" content="farmácia online, medicamentos, cosméticos, higiene pessoal, produtos ortopédicos, Caucaia, Ceará, Farmácia São José, comprar medicamentos online">
+  <title>Meu Carrinho | Farmácia São José</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  
+  <!-- SEO & Social Sharing -->
+  <meta property="og:title" content="Farmácia São José | Loja Online de Saúde e Bem-Estar">
+  <meta property="og:description" content="Farmácia São José — Sua farmácia online de confiança em Caucaia-CE. Medicamentos, cosméticos, higiene e muito mais com entrega rápida.">
+  <meta property="og:image" content="https://farmaciasaojose.com.br/logo.png">
+  <meta property="og:url" content="https://farmaciasaojose.com.br/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="topbar-text">🎉 <strong>Ofertas especiais!</strong> Aproveite descontos de até <strong>50% OFF</strong> em produtos selecionados</span>
+    <a href="ofertas.html" class="topbar-link">Ver Ofertas</a>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header-main">
+    <a href="index.html" class="header-logo"><img src="logo.png" alt="Farmácia São José" width="160" height="50"></a>
+
+    <div class="header-search">
+      <input type="text" class="header-search-input" id="searchInput" placeholder="Buscar medicamentos, cosméticos, higiene..." aria-label="Buscar produtos">
+      <button class="header-search-btn" aria-label="Buscar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+    </div>
+
+    <div class="header-actions">
+      <a href="minha-conta.html" class="header-action">
+        <div class="header-action-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="header-action-text"><span class="header-action-label">Olá, bem-vindo!</span><span class="header-action-value">Minha Conta</span></div>
+      </a>
+      <div class="header-action" onclick="window.location.href='carrinho.html'" id="cartBtn" style="cursor:pointer" onclick="window.location.href='carrinho.html'" style="cursor:pointer;">
+        <div class="header-action-icon" style="position:relative">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+          <span class="cart-badge">0</span>
+        </div>
+        <div class="header-action-text"><span class="header-action-label">Meu</span><span class="header-action-value">Carrinho</span></div>
+      </div>
+      <a href="https://wa.me/5585981113676?text=Olá!%20Gostaria%20de%20informações." class="header-whatsapp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Category Nav -->
+  <nav class="catnav">
+    <div class="catnav-inner">
+      <div class="mega-menu-wrapper" id="megaMenuWrapper">
+        <button class="catnav-btn-mega" id="btnMegaMenu" aria-expanded="false" aria-controls="megaMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          Todas as categorias
+        </button>
+        <!-- Mega Menu -->
+        <div class="mega-menu" id="megaMenu">
+          <div class="mega-tabs">
+            <button class="mega-tab active" data-target="mega-saude">Saúde</button>
+            <button class="mega-tab" data-target="mega-medicamentos">Medicamentos</button>
+            <button class="mega-tab" data-target="mega-vitaminas">Vitaminas e Suplementos</button>
+            <button class="mega-tab" data-target="mega-beleza">Beleza</button>
+            <button class="mega-tab" data-target="mega-cosmeticos">Cosméticos</button>
+            <button class="mega-tab" data-target="mega-mamae">Mamãe &amp; Bebê</button>
+            <button class="mega-tab" data-target="mega-cuidados">Cuidados Diários</button>
+            <button class="mega-tab" data-target="mega-pet">Pet</button>
+          </div>
+          <div class="mega-content-area">
+
+            <!-- ========== SAÚDE ========== -->
+            <div class="mega-tab-content active" id="mega-saude">
+              <aside class="mega-sidebar">
+                <button class="mega-side-btn active" data-panel="saude-1">Bem Estar</button>
+                <button class="mega-side-btn" data-panel="saude-2">Fitness</button>
+                <button class="mega-side-btn" data-panel="saude-3">Diabetes</button>
+                <button class="mega-side-btn" data-panel="saude-4">Alimentos Dietéticos</button>
+                <button class="mega-side-btn" data-panel="saude-5">Adoçantes</button>
+                <button class="mega-side-btn" data-panel="saude-6">Saúde Sexual</button>
+                <button class="mega-side-btn" data-panel="saude-7">Preservativos</button>
+                <button class="mega-side-btn" data-panel="saude-8">Higiene Íntima</button>
+                <button class="mega-side-btn" data-panel="saude-9">Lubrificantes</button>
+                <button class="mega-side-btn" data-panel="saude-10">Pele, Cabelos e Unhas</button>
+                <button class="mega-side-btn" data-panel="saude-11">Acessórios para Saúde Sexual</button>
+              </aside>
+              <div class="mega-panels">
+                <div class="mega-panel active" id="saude-1">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Relaxamento</span>
+                    <a href="vida-saudavel.html">Aromaterapia</a>
+                    <a href="vida-saudavel.html">Chás Medicinais</a>
+                    <a href="vida-saudavel.html">Suplementos para Sono</a>
+                    <a href="vida-saudavel.html">Melatonina</a>
+                    <span class="mega-links-title">Energia e Disposição</span>
+                    <a href="vida-saudavel.html">Guaraná em Cápsulas</a>
+                    <a href="vida-saudavel.html">Vitaminas do Complexo B</a>
+                    <a href="vida-saudavel.html">Coenzima Q10</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-2">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Suplementação Esportiva</span>
+                    <a href="vida-saudavel.html">Whey Protein</a>
+                    <a href="vida-saudavel.html">Creatina</a>
+                    <a href="vida-saudavel.html">BCAA</a>
+                    <a href="vida-saudavel.html">Pré-Treino</a>
+                    <a href="vida-saudavel.html">Glutamina</a>
+                    <span class="mega-links-title">Acessórios</span>
+                    <a href="vida-saudavel.html">Coqueteleiras</a>
+                    <a href="vida-saudavel.html">Barras de Proteína</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-3">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Monitoramento</span>
+                    <a href="medicamentos.html">Glicosímetros</a>
+                    <a href="medicamentos.html">Tiras Reagentes</a>
+                    <a href="medicamentos.html">Lancetas</a>
+                    <span class="mega-links-title">Cuidados</span>
+                    <a href="alimentos.html">Adoçantes para Diabéticos</a>
+                    <a href="alimentos.html">Alimentos Diet</a>
+                    <a href="medicamentos.html">Insulinas e Acessórios</a>
+                    <a href="vida-saudavel.html">Suplementos para Glicemia</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-4">
+                  <div class="mega-links">
+                    <a href="alimentos.html">Biscoitos Diet</a>
+                    <a href="alimentos.html">Geleias Zero Açúcar</a>
+                    <a href="alimentos.html">Chocolates Diet</a>
+                    <a href="alimentos.html">Pães Integrais</a>
+                    <a href="alimentos.html">Massas Integrais</a>
+                    <a href="alimentos.html">Snacks Saudáveis</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-5">
+                  <div class="mega-links">
+                    <a href="alimentos.html">Sucralose</a>
+                    <a href="alimentos.html">Stevia</a>
+                    <a href="alimentos.html">Xilitol</a>
+                    <a href="alimentos.html">Eritritol</a>
+                    <a href="alimentos.html">Adoçante Líquido</a>
+                    <a href="alimentos.html">Adoçante em Pó</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-6">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Géis Estimulantes</a>
+                    <a href="vida-saudavel.html">Lubrificantes Íntimos</a>
+                    <a href="vida-saudavel.html">Suplementos para Performance</a>
+                    <a href="vida-saudavel.html">Kits Especiais</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-7">
+                  <div class="mega-links">
+                    <a href="higiene.html">Jontex</a>
+                    <a href="higiene.html">Olla</a>
+                    <a href="higiene.html">Prudence</a>
+                    <a href="higiene.html">Preservativos Texturizados</a>
+                    <a href="higiene.html">Preservativos Ultra Finos</a>
+                    <a href="higiene.html">Preservativos Saborizados</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-8">
+                  <div class="mega-links">
+                    <a href="higiene.html">Sabonete Líquido Íntimo</a>
+                    <a href="higiene.html">Desodorante Íntimo</a>
+                    <a href="higiene.html">Lenços Umedecidos Íntimos</a>
+                    <a href="higiene.html">Gel Higienizante</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-9">
+                  <div class="mega-links">
+                    <a href="higiene.html">KY Gel</a>
+                    <a href="higiene.html">Lubrificante à Base de Água</a>
+                    <a href="higiene.html">Lubrificante Silicone</a>
+                    <a href="higiene.html">Gel de Massagem</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-10">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Pele</span>
+                    <a href="cosmeticos.html">Tratamento para Acne</a>
+                    <a href="cosmeticos.html">Cicatrizes e Imperfeições</a>
+                    <a href="cosmeticos.html">Hidratantes Corporais</a>
+                    <span class="mega-links-title">Cabelos</span>
+                    <a href="cosmeticos.html">Antiqueda</a>
+                    <a href="cosmeticos.html">Crescimento Capilar</a>
+                    <span class="mega-links-title">Unhas</span>
+                    <a href="cosmeticos.html">Fortalecedores de Unha</a>
+                    <a href="cosmeticos.html">Colágenos</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="saude-11">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Massageadores</a>
+                    <a href="vida-saudavel.html">Anéis e Acessórios</a>
+                    <a href="vida-saudavel.html">Kits Sensuais</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ========== MEDICAMENTOS ========== -->
+            <div class="mega-tab-content" id="mega-medicamentos">
+              <aside class="mega-sidebar">
+                <button class="mega-side-btn active" data-panel="med-1">Analgésicos</button>
+                <button class="mega-side-btn" data-panel="med-2">Anti-inflamatórios</button>
+                <button class="mega-side-btn" data-panel="med-3">Gripes e Resfriados</button>
+                <button class="mega-side-btn" data-panel="med-4">Antibióticos</button>
+                <button class="mega-side-btn" data-panel="med-5">Antialérgicos</button>
+                <button class="mega-side-btn" data-panel="med-6">Digestivos</button>
+                <button class="mega-side-btn" data-panel="med-7">Dermatológicos</button>
+                <button class="mega-side-btn" data-panel="med-8">Oftalmológicos</button>
+                <button class="mega-side-btn" data-panel="med-9">Primeiros Socorros</button>
+                <button class="mega-side-btn" data-panel="med-10">Antissépticos</button>
+              </aside>
+              <div class="mega-panels">
+                <div class="mega-panel active" id="med-1">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Dipirona</a>
+                    <a href="medicamentos.html">Paracetamol</a>
+                    <a href="medicamentos.html">Ibuprofeno</a>
+                    <a href="medicamentos.html">Ácido Acetilsalicílico (AAS)</a>
+                    <a href="medicamentos.html">Novalgina</a>
+                    <a href="medicamentos.html">Dorflex</a>
+                    <a href="medicamentos.html">Torsilax</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-2">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Nimesulida</a>
+                    <a href="medicamentos.html">Diclofenaco</a>
+                    <a href="medicamentos.html">Cetoprofeno</a>
+                    <a href="medicamentos.html">Naproxeno</a>
+                    <a href="medicamentos.html">Piroxicam</a>
+                    <a href="medicamentos.html">Meloxicam</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-3">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Antigripais</a>
+                    <a href="medicamentos.html">Xaropes para Tosse</a>
+                    <a href="medicamentos.html">Descongestionantes Nasais</a>
+                    <a href="medicamentos.html">Pastilhas para Garganta</a>
+                    <a href="medicamentos.html">Sprays Nasais</a>
+                    <a href="medicamentos.html">Vitamina C Efervescente</a>
+                    <a href="medicamentos.html">Mel e Própolis</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-4">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Amoxicilina</a>
+                    <a href="medicamentos.html">Azitromicina</a>
+                    <a href="medicamentos.html">Cefalexina</a>
+                    <a href="medicamentos.html">Ciprofloxacino</a>
+                    <span class="mega-links-title">⚠️ Venda sob prescrição médica</span>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-5">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Loratadina</a>
+                    <a href="medicamentos.html">Cetirizina</a>
+                    <a href="medicamentos.html">Desloratadina</a>
+                    <a href="medicamentos.html">Fexofenadina</a>
+                    <a href="medicamentos.html">Dexclorfeniramina</a>
+                    <a href="medicamentos.html">Colírios Antialérgicos</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-6">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Antiácidos</a>
+                    <a href="medicamentos.html">Omeprazol</a>
+                    <a href="medicamentos.html">Esomeprazol</a>
+                    <a href="medicamentos.html">Simeticona (Gases)</a>
+                    <a href="medicamentos.html">Laxantes</a>
+                    <a href="medicamentos.html">Probióticos</a>
+                    <a href="medicamentos.html">Sal de Fruta</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-7">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Pomadas para Micose</a>
+                    <a href="medicamentos.html">Tratamento para Piolhos</a>
+                    <a href="medicamentos.html">Antifúngicos</a>
+                    <a href="medicamentos.html">Cremes para Dermatite</a>
+                    <a href="medicamentos.html">Pomadas Cicatrizantes</a>
+                    <a href="medicamentos.html">Tratamento para Herpes</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-8">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Colírios Lubrificantes</a>
+                    <a href="medicamentos.html">Colírios Anti-inflamatórios</a>
+                    <a href="medicamentos.html">Soluções para Lentes</a>
+                    <a href="medicamentos.html">Lágrimas Artificiais</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-9">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Curativos e Band-Aids</a>
+                    <a href="medicamentos.html">Gaze e Algodão</a>
+                    <a href="medicamentos.html">Esparadrapo e Fita Micropore</a>
+                    <a href="medicamentos.html">Soro Fisiológico</a>
+                    <a href="medicamentos.html">Termômetros</a>
+                    <a href="medicamentos.html">Medidores de Pressão</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="med-10">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Álcool 70%</a>
+                    <a href="medicamentos.html">Álcool em Gel</a>
+                    <a href="medicamentos.html">Água Oxigenada</a>
+                    <a href="medicamentos.html">Iodopovidona</a>
+                    <a href="medicamentos.html">Clorexidina</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ========== VITAMINAS E SUPLEMENTOS ========== -->
+            <div class="mega-tab-content" id="mega-vitaminas">
+              <aside class="mega-sidebar">
+                <button class="mega-side-btn active" data-panel="vit-1">Polivitamínicos</button>
+                <button class="mega-side-btn" data-panel="vit-2">Vitaminas Individuais</button>
+                <button class="mega-side-btn" data-panel="vit-3">Minerais</button>
+                <button class="mega-side-btn" data-panel="vit-4">Ômegas</button>
+                <button class="mega-side-btn" data-panel="vit-5">Colágeno</button>
+                <button class="mega-side-btn" data-panel="vit-6">Fitoterápicos</button>
+                <button class="mega-side-btn" data-panel="vit-7">Imunidade</button>
+                <button class="mega-side-btn" data-panel="vit-8">Emagrecimento</button>
+              </aside>
+              <div class="mega-panels">
+                <div class="mega-panel active" id="vit-1">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Centrum</a>
+                    <a href="vida-saudavel.html">Lavitan</a>
+                    <a href="vida-saudavel.html">Pharmaton</a>
+                    <a href="vida-saudavel.html">Vitaminas A-Z</a>
+                    <a href="vida-saudavel.html">Multivitamínico Feminino</a>
+                    <a href="vida-saudavel.html">Multivitamínico Masculino</a>
+                    <a href="vida-saudavel.html">Multivitamínico Sênior</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="vit-2">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Vitamina C</a>
+                    <a href="vida-saudavel.html">Vitamina D</a>
+                    <a href="vida-saudavel.html">Vitamina E</a>
+                    <a href="vida-saudavel.html">Vitamina B12</a>
+                    <a href="vida-saudavel.html">Complexo B</a>
+                    <a href="vida-saudavel.html">Ácido Fólico</a>
+                    <a href="vida-saudavel.html">Biotina</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="vit-3">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Zinco</a>
+                    <a href="vida-saudavel.html">Ferro</a>
+                    <a href="vida-saudavel.html">Magnésio</a>
+                    <a href="vida-saudavel.html">Cálcio</a>
+                    <a href="vida-saudavel.html">Selênio</a>
+                    <a href="vida-saudavel.html">Potássio</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="vit-4">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Ômega 3</a>
+                    <a href="vida-saudavel.html">Ômega 3 DHA</a>
+                    <a href="vida-saudavel.html">Ômega 3 EPA</a>
+                    <a href="vida-saudavel.html">Óleo de Coco</a>
+                    <a href="vida-saudavel.html">Óleo de Linhaça</a>
+                    <a href="vida-saudavel.html">Óleo de Prímula</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="vit-5">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Colágeno Hidrolisado</a>
+                    <a href="vida-saudavel.html">Colágeno Tipo II</a>
+                    <a href="vida-saudavel.html">Colágeno Verisol</a>
+                    <a href="vida-saudavel.html">Colágeno em Pó</a>
+                    <a href="vida-saudavel.html">Colágeno em Cápsulas</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="vit-6">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Passiflora (Maracujá)</a>
+                    <a href="vida-saudavel.html">Valeriana</a>
+                    <a href="vida-saudavel.html">Espinheira Santa</a>
+                    <a href="vida-saudavel.html">Cúrcuma</a>
+                    <a href="vida-saudavel.html">Ginkgo Biloba</a>
+                    <a href="vida-saudavel.html">Equinácea</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="vit-7">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Vitamina C + Zinco</a>
+                    <a href="vida-saudavel.html">Própolis</a>
+                    <a href="vida-saudavel.html">Equinácea</a>
+                    <a href="vida-saudavel.html">Glutamina</a>
+                    <a href="vida-saudavel.html">Probióticos</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="vit-8">
+                  <div class="mega-links">
+                    <a href="vida-saudavel.html">Termogênicos</a>
+                    <a href="vida-saudavel.html">L-Carnitina</a>
+                    <a href="vida-saudavel.html">CLA</a>
+                    <a href="vida-saudavel.html">Quitosana</a>
+                    <a href="vida-saudavel.html">Shakes Substitutos</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ========== BELEZA ========== -->
+            <div class="mega-tab-content" id="mega-beleza">
+              <aside class="mega-sidebar">
+                <button class="mega-side-btn active" data-panel="bel-1">Maquiagem</button>
+                <button class="mega-side-btn" data-panel="bel-2">Esmaltes</button>
+                <button class="mega-side-btn" data-panel="bel-3">Cabelos</button>
+                <button class="mega-side-btn" data-panel="bel-4">Perfumaria</button>
+                <button class="mega-side-btn" data-panel="bel-5">Acessórios de Beleza</button>
+                <button class="mega-side-btn" data-panel="bel-6">Depilação</button>
+              </aside>
+              <div class="mega-panels">
+                <div class="mega-panel active" id="bel-1">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Rosto</span>
+                    <a href="cosmeticos.html">Base Líquida</a>
+                    <a href="cosmeticos.html">Corretivos</a>
+                    <a href="cosmeticos.html">Pó Compacto</a>
+                    <a href="cosmeticos.html">Blush</a>
+                    <a href="cosmeticos.html">Primer</a>
+                    <span class="mega-links-title">Olhos</span>
+                    <a href="cosmeticos.html">Rímel</a>
+                    <a href="cosmeticos.html">Delineador</a>
+                    <a href="cosmeticos.html">Sombras</a>
+                    <span class="mega-links-title">Lábios</span>
+                    <a href="cosmeticos.html">Batons</a>
+                    <a href="cosmeticos.html">Gloss Labial</a>
+                    <a href="cosmeticos.html">Lip Tint</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="bel-2">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Esmaltes Cremosos</a>
+                    <a href="cosmeticos.html">Esmaltes Cintilantes</a>
+                    <a href="cosmeticos.html">Base e Extra Brilho</a>
+                    <a href="cosmeticos.html">Removedor de Esmalte</a>
+                    <a href="cosmeticos.html">Kit Manicure</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="bel-3">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Shampoos Especiais</a>
+                    <a href="cosmeticos.html">Condicionadores</a>
+                    <a href="cosmeticos.html">Máscaras de Tratamento</a>
+                    <a href="cosmeticos.html">Óleos Capilares</a>
+                    <a href="cosmeticos.html">Leave-in / Creme para Pentear</a>
+                    <a href="cosmeticos.html">Coloração e Tintura</a>
+                    <a href="cosmeticos.html">Tratamento Antiqueda</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="bel-4">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Femininos</span>
+                    <a href="cosmeticos.html">Perfumes Florais</a>
+                    <a href="cosmeticos.html">Body Splash</a>
+                    <span class="mega-links-title">Masculinos</span>
+                    <a href="cosmeticos.html">Perfumes Masculinos</a>
+                    <a href="cosmeticos.html">Desodorantes Colônia</a>
+                    <span class="mega-links-title">Unissex</span>
+                    <a href="cosmeticos.html">Águas de Colônia</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="bel-5">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Pincéis e Esponjas</a>
+                    <a href="cosmeticos.html">Espelhos</a>
+                    <a href="cosmeticos.html">Necessaires</a>
+                    <a href="cosmeticos.html">Organizadores</a>
+                    <a href="cosmeticos.html">Chapinhas e Secadores</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="bel-6">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Cera Depilatória</a>
+                    <a href="cosmeticos.html">Creme Depilatório</a>
+                    <a href="cosmeticos.html">Lâminas Descartáveis</a>
+                    <a href="cosmeticos.html">Aparelhos de Barbear</a>
+                    <a href="cosmeticos.html">Pós-Depilação</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ========== COSMÉTICOS ========== -->
+            <div class="mega-tab-content" id="mega-cosmeticos">
+              <aside class="mega-sidebar">
+                <button class="mega-side-btn active" data-panel="cos-1">Cuidados Faciais</button>
+                <button class="mega-side-btn" data-panel="cos-2">Proteção Solar</button>
+                <button class="mega-side-btn" data-panel="cos-3">Anti-idade</button>
+                <button class="mega-side-btn" data-panel="cos-4">Cuidados Corporais</button>
+                <button class="mega-side-btn" data-panel="cos-5">Tratamento Especializado</button>
+                <button class="mega-side-btn" data-panel="cos-6">Dermocosméticos</button>
+              </aside>
+              <div class="mega-panels">
+                <div class="mega-panel active" id="cos-1">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Hidratantes Faciais</a>
+                    <a href="cosmeticos.html">Sabonetes Faciais</a>
+                    <a href="cosmeticos.html">Tônicos e Loções</a>
+                    <a href="cosmeticos.html">Água Micelar</a>
+                    <a href="cosmeticos.html">Esfoliantes Faciais</a>
+                    <a href="cosmeticos.html">Máscaras Faciais</a>
+                    <a href="cosmeticos.html">Sérum Facial</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cos-2">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Protetor Solar Facial</a>
+                    <a href="cosmeticos.html">Protetor Solar Corporal</a>
+                    <a href="cosmeticos.html">Protetor Solar Infantil</a>
+                    <a href="cosmeticos.html">Protetor Solar com Cor</a>
+                    <a href="cosmeticos.html">Protetor Labial com FPS</a>
+                    <a href="cosmeticos.html">Bronzeadores</a>
+                    <a href="cosmeticos.html">Pós-Sol</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cos-3">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Cremes Antissinais</a>
+                    <a href="cosmeticos.html">Sérum com Retinol</a>
+                    <a href="cosmeticos.html">Vitamina C Tópica</a>
+                    <a href="cosmeticos.html">Ácido Hialurônico</a>
+                    <a href="cosmeticos.html">Creme para Olheiras</a>
+                    <a href="cosmeticos.html">Peeling Facial</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cos-4">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Hidratantes Corporais</a>
+                    <a href="cosmeticos.html">Óleos Corporais</a>
+                    <a href="cosmeticos.html">Cremes para Mãos e Pés</a>
+                    <a href="cosmeticos.html">Esfoliantes Corporais</a>
+                    <a href="cosmeticos.html">Cremes para Estrias</a>
+                    <a href="cosmeticos.html">Anticelulite</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cos-5">
+                  <div class="mega-links">
+                    <a href="cosmeticos.html">Tratamento para Acne</a>
+                    <a href="cosmeticos.html">Tratamento para Manchas</a>
+                    <a href="cosmeticos.html">Tratamento para Rosácea</a>
+                    <a href="cosmeticos.html">Pele Sensível</a>
+                    <a href="cosmeticos.html">Dermatite Atópica</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cos-6">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Marcas Premium</span>
+                    <a href="cosmeticos.html">La Roche-Posay</a>
+                    <a href="cosmeticos.html">Vichy</a>
+                    <a href="cosmeticos.html">Bioderma</a>
+                    <a href="cosmeticos.html">Neutrogena</a>
+                    <a href="cosmeticos.html">RoC</a>
+                    <a href="cosmeticos.html">Eucerin</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ========== MAMÃE & BEBÊ ========== -->
+            <div class="mega-tab-content" id="mega-mamae">
+              <aside class="mega-sidebar">
+                <button class="mega-side-btn active" data-panel="mam-1">Fraldas</button>
+                <button class="mega-side-btn" data-panel="mam-2">Higiene do Bebê</button>
+                <button class="mega-side-btn" data-panel="mam-3">Alimentação Infantil</button>
+                <button class="mega-side-btn" data-panel="mam-4">Saúde do Bebê</button>
+                <button class="mega-side-btn" data-panel="mam-5">Gestante e Mamãe</button>
+                <button class="mega-side-btn" data-panel="mam-6">Acessórios Infantis</button>
+              </aside>
+              <div class="mega-panels">
+                <div class="mega-panel active" id="mam-1">
+                  <div class="mega-links">
+                    <a href="higiene.html">Fraldas Pampers</a>
+                    <a href="higiene.html">Fraldas Huggies</a>
+                    <a href="higiene.html">Fraldas MamyPoko</a>
+                    <a href="higiene.html">Fraldas Babysec</a>
+                    <a href="higiene.html">Fraldas para Piscina</a>
+                    <a href="higiene.html">Lenços Umedecidos</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="mam-2">
+                  <div class="mega-links">
+                    <a href="higiene.html">Shampoo Infantil</a>
+                    <a href="higiene.html">Sabonete para Bebê</a>
+                    <a href="higiene.html">Colônia Infantil</a>
+                    <a href="higiene.html">Talco para Bebê</a>
+                    <a href="higiene.html">Cotonetes Baby</a>
+                    <a href="higiene.html">Cortador de Unhas Baby</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="mam-3">
+                  <div class="mega-links">
+                    <a href="alimentos.html">Fórmulas Infantis</a>
+                    <a href="alimentos.html">Papinhas</a>
+                    <a href="alimentos.html">Cereais Infantis</a>
+                    <a href="alimentos.html">Leite de Transição</a>
+                    <a href="alimentos.html">Sucos Infantis</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="mam-4">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Pomadas para Assadura</a>
+                    <a href="medicamentos.html">Antigases Infantil</a>
+                    <a href="medicamentos.html">Vitaminas Infantis</a>
+                    <a href="medicamentos.html">Termômetro Digital</a>
+                    <a href="medicamentos.html">Aspirador Nasal</a>
+                    <a href="medicamentos.html">Soro Fisiológico</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="mam-5">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Para Gestantes</span>
+                    <a href="vida-saudavel.html">Ácido Fólico</a>
+                    <a href="vida-saudavel.html">Vitaminas Pré-natais</a>
+                    <a href="cosmeticos.html">Cremes para Estrias</a>
+                    <span class="mega-links-title">Amamentação</span>
+                    <a href="higiene.html">Absorventes para Seios</a>
+                    <a href="higiene.html">Conchas para Amamentação</a>
+                    <a href="higiene.html">Pomada para Mamilos</a>
+                    <a href="higiene.html">Bombas de Leite</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="mam-6">
+                  <div class="mega-links">
+                    <a href="higiene.html">Mamadeiras</a>
+                    <a href="higiene.html">Chupetas</a>
+                    <a href="higiene.html">Mordedores</a>
+                    <a href="higiene.html">Copos de Transição</a>
+                    <a href="higiene.html">Banheiras Infantis</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ========== CUIDADOS DIÁRIOS ========== -->
+            <div class="mega-tab-content" id="mega-cuidados">
+              <aside class="mega-sidebar">
+                <button class="mega-side-btn active" data-panel="cui-1">Saúde Bucal</button>
+                <button class="mega-side-btn" data-panel="cui-2">Sabonetes</button>
+                <button class="mega-side-btn" data-panel="cui-3">Desodorantes</button>
+                <button class="mega-side-btn" data-panel="cui-4">Shampoo e Condicionador</button>
+                <button class="mega-side-btn" data-panel="cui-5">Barbear</button>
+                <button class="mega-side-btn" data-panel="cui-6">Papel Higiênico e Absorventes</button>
+                <button class="mega-side-btn" data-panel="cui-7">Cuidado com as Mãos</button>
+              </aside>
+              <div class="mega-panels">
+                <div class="mega-panel active" id="cui-1">
+                  <div class="mega-links">
+                    <a href="higiene.html">Cremes Dentais</a>
+                    <a href="higiene.html">Escovas de Dente</a>
+                    <a href="higiene.html">Enxaguante Bucal</a>
+                    <a href="higiene.html">Fio Dental</a>
+                    <a href="higiene.html">Escova Interdental</a>
+                    <a href="higiene.html">Clareamento Dental</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cui-2">
+                  <div class="mega-links">
+                    <a href="higiene.html">Sabonete em Barra</a>
+                    <a href="higiene.html">Sabonete Líquido</a>
+                    <a href="higiene.html">Sabonete Antibacteriano</a>
+                    <a href="higiene.html">Sabonete Hidratante</a>
+                    <a href="higiene.html">Sabonete Esfoliante</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cui-3">
+                  <div class="mega-links">
+                    <span class="mega-links-title">Aerossol</span>
+                    <a href="higiene.html">Rexona</a>
+                    <a href="higiene.html">Dove</a>
+                    <a href="higiene.html">Nivea</a>
+                    <span class="mega-links-title">Roll-on</span>
+                    <a href="higiene.html">Desodorante Roll-on Feminino</a>
+                    <a href="higiene.html">Desodorante Roll-on Masculino</a>
+                    <span class="mega-links-title">Creme</span>
+                    <a href="higiene.html">Desodorante em Creme</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cui-4">
+                  <div class="mega-links">
+                    <a href="higiene.html">Shampoo Anticaspa</a>
+                    <a href="higiene.html">Shampoo Hidratante</a>
+                    <a href="higiene.html">Shampoo Antiqueda</a>
+                    <a href="higiene.html">Condicionador</a>
+                    <a href="higiene.html">Creme de Tratamento</a>
+                    <a href="higiene.html">Óleo Capilar</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cui-5">
+                  <div class="mega-links">
+                    <a href="higiene.html">Aparelhos de Barbear</a>
+                    <a href="higiene.html">Espuma de Barbear</a>
+                    <a href="higiene.html">Gel de Barbear</a>
+                    <a href="higiene.html">Pós-Barba</a>
+                    <a href="higiene.html">Lâminas de Barbear</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cui-6">
+                  <div class="mega-links">
+                    <a href="higiene.html">Papel Higiênico</a>
+                    <a href="higiene.html">Lenços de Papel</a>
+                    <a href="higiene.html">Absorventes Femininos</a>
+                    <a href="higiene.html">Protetores Diários</a>
+                    <a href="higiene.html">Coletores Menstruais</a>
+                    <a href="higiene.html">Calcinha Absorvente</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="cui-7">
+                  <div class="mega-links">
+                    <a href="higiene.html">Álcool em Gel</a>
+                    <a href="higiene.html">Sabonete Líquido</a>
+                    <a href="higiene.html">Creme Hidratante para Mãos</a>
+                    <a href="higiene.html">Luvas Descartáveis</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ========== PET ========== -->
+            <div class="mega-tab-content" id="mega-pet">
+              <aside class="mega-sidebar">
+                <button class="mega-side-btn active" data-panel="pet-1">Higiene Pet</button>
+                <button class="mega-side-btn" data-panel="pet-2">Antipulgas e Carrapatos</button>
+                <button class="mega-side-btn" data-panel="pet-3">Alimentação</button>
+                <button class="mega-side-btn" data-panel="pet-4">Saúde Animal</button>
+                <button class="mega-side-btn" data-panel="pet-5">Acessórios</button>
+              </aside>
+              <div class="mega-panels">
+                <div class="mega-panel active" id="pet-1">
+                  <div class="mega-links">
+                    <a href="higiene.html">Shampoo para Cães</a>
+                    <a href="higiene.html">Shampoo para Gatos</a>
+                    <a href="higiene.html">Condicionador Pet</a>
+                    <a href="higiene.html">Perfume Pet</a>
+                    <a href="higiene.html">Tapetes Higiênicos</a>
+                    <a href="higiene.html">Lenços Umedecidos Pet</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="pet-2">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Coleiras Antipulgas</a>
+                    <a href="medicamentos.html">Pipetas Antipulgas</a>
+                    <a href="medicamentos.html">Spray Antipulgas</a>
+                    <a href="medicamentos.html">Comprimidos Antipulgas</a>
+                    <a href="medicamentos.html">Vermífugos</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="pet-3">
+                  <div class="mega-links">
+                    <a href="alimentos.html">Ração Seca Premium</a>
+                    <a href="alimentos.html">Ração Úmida / Sachê</a>
+                    <a href="alimentos.html">Petiscos e Snacks</a>
+                    <a href="alimentos.html">Suplementos Pet</a>
+                    <a href="alimentos.html">Ração Medicamentosa</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="pet-4">
+                  <div class="mega-links">
+                    <a href="medicamentos.html">Vitaminas para Pet</a>
+                    <a href="medicamentos.html">Probióticos Pet</a>
+                    <a href="medicamentos.html">Cicatrizantes Pet</a>
+                    <a href="medicamentos.html">Colírios Pet</a>
+                    <a href="medicamentos.html">Limpeza de Ouvido</a>
+                  </div>
+                </div>
+                <div class="mega-panel" id="pet-5">
+                  <div class="mega-links">
+                    <a href="higiene.html">Comedouros e Bebedouros</a>
+                    <a href="higiene.html">Coleiras e Guias</a>
+                    <a href="higiene.html">Brinquedos Pet</a>
+                    <a href="higiene.html">Camas e Casas</a>
+                    <a href="higiene.html">Transporte Pet</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <a href="ofertas.html" class="catnav-link highlight">Ofertas até 50% Off</a>
+      <a href="medicamentos.html" class="catnav-link">Medicamentos</a>
+      <a href="cosmeticos.html" class="catnav-link">Cosméticos e Beleza</a>
+      <a href="higiene.html" class="catnav-link">Higiene Pessoal</a>
+      <a href="ortopedicos.html" class="catnav-link">Prod. Ortopédicos</a>
+      <a href="alimentos.html" class="catnav-link">Alimentos</a>
+      <a href="vida-saudavel.html" class="catnav-link">Vida Saudável</a>
+    </div>
+  </nav>
+
+</header>
+
+<div class="breadcrumb container">
+  <a href="index.html">Home</a>
+  <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+  <span class="current">Meu Carrinho</span>
+</div>
+
+<main class="cart-page container">
+  <h1 class="cart-page-title">
+    <svg viewBox="0 0 24 24"><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/></svg>
+    Meu Carrinho
+  </h1>
+
+  <!-- Vazio -->
+  <div class="cart-empty" id="cartEmpty" style="display:none">
+    <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+    <h3>Seu carrinho está vazio</h3>
+    <p>Adicione produtos ao seu carrinho para continuar comprando.</p>
+    <a href="index.html" class="btn-continue-shopping">
+      <svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+      Continuar Comprando
+    </a>
+  </div>
+
+  <div class="cart-layout" id="cartMain">
+    <div class="cart-col-main">
+      <div class="cart-delivery">
+        <h3>Calcular Entrega</h3>
+        <div class="cart-cep-row">
+          <input type="text" placeholder="Digite seu CEP..." maxlength="9">
+          <button class="btn-cep">Calcular</button>
+        </div>
+        <a href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank" class="cart-cep-link">
+          Não sei meu CEP <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+
+      <div class="cart-items">
+        <h3>Lista de Itens</h3>
+        <div id="cartItemsList">
+          <!-- Items via JS -->
+        </div>
+      </div>
+    </div>
+
+    <aside class="cart-summary" id="cartSummary">
+      <h3 class="cart-summary-title">Resumo do Pedido</h3>
+      
+      <div class="cart-coupon">
+        <div class="cart-coupon-label"><svg viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg> Cupom</div>
+        <input type="text" placeholder="Código do cupom">
+        <button class="btn-coupon">Aplicar</button>
+      </div>
+
+      <div class="cart-summary-row">
+        <span class="label">Subtotal</span>
+        <span class="value" id="summarySubtotal">R$ 0,00</span>
+      </div>
+      <div class="cart-summary-row">
+        <span class="label">Descontos</span>
+        <span class="value discount" id="summaryDiscount">-R$ 0,00</span>
+      </div>
+      <div class="cart-summary-row">
+        <span class="label">Frete</span>
+        <span class="value">A calcular</span>
+      </div>
+
+      <div class="cart-summary-total">
+        <span class="label">Total</span>
+        <span class="value" id="summaryTotal">R$ 0,00</span>
+      </div>
+
+      <a href="https://wa.me/5585981113676?text=Olá,%20gostaria%20de%20finalizar%20meu%20pedido." class="btn-checkout" target="_blank">Finalizar Compra <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="index.html" class="cart-more-link">Escolher mais produtos</a>
+
+      <div class="cart-consultant">
+        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span class="cart-consultant-label">Código do consultor</span>
+      </div>
+      <div class="cart-coupon" style="margin-top:8px; border:none; padding:0">
+        <input type="text" placeholder="Código">
+        <button class="btn-coupon">Aplicar</button>
+      </div>
+    </aside>
+  </div>
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="logo.png" alt="Farmácia São José" class="footer-brand-logo">
+        <p class="footer-brand-text">Sua farmácia online de confiança em Caucaia-CE. Medicamentos, cosméticos, higiene e muito mais com preços acessíveis e entrega rápida.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/5585981113676" class="footer-social-link" aria-label="WhatsApp" target="_blank"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+          <a href="mailto:farmaciacomercialbarcelos@gmail.com" class="footer-social-link" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></svg></a>
+        </div>
+      </div>
+      <div><h4 class="footer-heading">Links Rápidos</h4><nav class="footer-links"><a href="index.html" class="footer-link">Home</a><a href="index.html#departamentos" class="footer-link">Categorias</a><a href="ofertas.html" class="footer-link">Ofertas</a><a href="#sobre" class="footer-link">Sobre</a><a href="#contato" class="footer-link">Contato</a></nav></div>
+      <div><h4 class="footer-heading">Categorias</h4><nav class="footer-links"><a href="medicamentos.html" class="footer-link">Medicamentos</a><a href="cosmeticos.html" class="footer-link">Cosméticos</a><a href="higiene.html" class="footer-link">Higiene Pessoal</a><a href="ortopedicos.html" class="footer-link">Prod. Ortopédicos</a><a href="alimentos.html" class="footer-link">Alimentos</a></nav></div>
+      <div><h4 class="footer-heading">Contato</h4>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>R. Antonio Moreira da Rocha, 84 A, Grilo, Caucaia-CE</span></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span>(85) 98111-3676</span></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></svg><span>farmaciacomercialbarcelos@gmail.com</span></div>
+      </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Farmácia São José — FARMACIA COMERCIAL BARCELOS LTDA — CNPJ: 51.538.011/0001-60</p>
+      <div class="footer-bottom-links"><a href="#">Privacidade</a><a href="#">Termos</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/5585981113676?text=Olá! Vim pelo site e gostaria de informações." class="wpp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <span class="wpp-tooltip">Fale conosco!</span>
+  <div class="wpp-btn"><svg viewBox="0 0 448 512" fill="white"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.7 17.7 69.4 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.1 0-65.6-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.4-8.6-44.6-27.4-16.5-14.7-27.6-32.9-30.8-38.5-3.2-5.6-.3-8.6 2.5-11.4 2.5-2.5 5.5-6.5 8.3-9.7 2.8-3.3 3.7-5.6 5.5-9.3 1.8-3.7.9-7-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.8 23.5 9.2 31.5 11.8 13.3 4.2 25.4 3.6 35 2.2 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></div>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backToTop" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+<script src="pages.js"></script>
+</body>
+</html>

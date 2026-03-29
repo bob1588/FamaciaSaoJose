@@ -1,0 +1,32 @@
+
+[UX AUDIT] 12 files checked
+--------------------------------------------------
+[!] ISSUES (10):
+  - [Hick's Law] alimentos.html: 37 nav items (Max 7)
+  - [Hick's Law] carrinho.html: 41 nav items (Max 7)
+  - [Hick's Law] cosmeticos.html: 37 nav items (Max 7)
+  - [Hick's Law] higiene.html: 37 nav items (Max 7)
+  - [Hick's Law] index.html: 46 nav items (Max 7)
+  - [Hick's Law] medicamentos.html: 37 nav items (Max 7)
+  - [Hick's Law] minha-conta.html: 38 nav items (Max 7)
+  - [Hick's Law] ofertas.html: 37 nav items (Max 7)
+  - [Hick's Law] ortopedicos.html: 37 nav items (Max 7)
+  - [Hick's Law] vida-saudavel.html: 37 nav items (Max 7)
+[*] WARNINGS (228):
+  - [Miller's Law] alimentos.html: Complex form (9 fields)
+  - [Von Restorff] alimentos.html: No primary CTA
+  - [Serial Position] alimentos.html: Last nav item may not be important. Place key actions at start/end.
+  - [Visceral] alimentos.html: Hero section lacks visual appeal. Consider gradients or subtle animations.
+  - [Behavioral] alimentos.html: Interactive elements lack immediate feedback. Add hover/focus/disabled states.
+  - [Reflective] alimentos.html: Long-form content without brand story/values. Add 'About' or 'Why We Exist' section.
+  - [Trust] alimentos.html: Footer lacks authority signals. Add certifications, awards, or media mentions.
+  - [Cognitive Load] alimentos.html: Many form elements without progressive disclosure. Consider accordion, tabs, or 'Advanced' toggle.
+  - [Persuasion] alimentos.html: Prices without anchoring. Show original price to frame discount value.
+  - [Typography] alimentos.html: No line length constraint (45-75ch). Use max-w-prose or max-w-[65ch].
+  - [Typography] alimentos.html: Text elements found without line-height. Body: 1.4-1.6, Headings: 1.1-1.3
+  - [Typography] alimentos.html: Skipped heading level (h1 -> h4). Maintain sequential hierarchy.
+  - [Visual] alimentos.html: Hero section without visual interest. Consider gradient for depth.
+  - [Visual] alimentos.html: Flat design with no depth. Consider shadows or subtle gradients for hierarchy.
+  - [Animation] alimentos.html: Interactive elements without hover/focus states. Add micro-interactions for feedback.
+[+] PASSED CHECKS: 12
+STATUS: FAIL
